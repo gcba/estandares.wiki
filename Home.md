@@ -7,7 +7,7 @@
 
 Iniciativa
 
-¡El equipo de **Experiencia Digital** lanza la primer versión 1.0  del sistema de diseño Obelisco y estándares para los productos digitales de la ciudad! Esto incluye documentación con fundamentes y herramientas para trabajar sobre productos y servicio. Los archivos de diseño y desarrollo para cada componente, así como también las primeras fichas de uso y función para los componentes para ayudar a los equipos de diferentes áreas de la Ciudad y a proveedores a adoptar el Sistema de Diseño en sus proyectos.
+¡El equipo de **Experiencia Digital** lanza la primer versión 1.0  del sistema de diseño Obelisco y estándares para los productos digitales de la ciudad! Esto incluye documentación y herramientas para trabajar sobre productos y servicios. Los archivos de diseño y desarrollo para cada componente, así como también las primeras fichas sobre los componentes para ayudar a los equipos de diferentes áreas de gobierno y a proveedores a adoptar el Sistema de Diseño en sus proyectos.
 
 Historia
 
