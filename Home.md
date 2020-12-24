@@ -11,6 +11,6 @@ Iniciativa
 
 Historia
 
-Los estándares y el sistema de diseño Obelisco, fue construido por un equipo colaborativo en experiencia Digital. Desde noviembre del 2018 viene trabajando en generar estándares de usabilidad y accesibilidad en formularios. A partir de marzo del 2020, desde la nueva Subsecretaría de Experiencia Digital paso a ser un proyecto donde durante 8 meses de trabajo en un equipo colaborativo con intermitencias de proyectos satélites se puedo llevar adelante el comienzo de la primera versión del proyecto. 
+Los estándares y el sistema de diseño Obelisco, esta construido por un equipo colaborativo en experiencia digital. Desde noviembre del 2018 trabajamos  en generar estándares de usabilidad y accesibilidad sobre los formularios. A partir de marzo del 2020, desde la nueva Subsecretaría de Experiencia Digital paso a ser un proyecto en los que durante 8 meses de trabajo en un equipo colaborativo con intermitencias de proyectos satélites se puedo llevar adelante el comienzo de la primera versión del proyecto. 
 
-Lea sobre el proceso inicial , así como dónde hemos estado y hacia dónde vamos .
+Lea sobre el proceso inicial, dónde estado y hacia dónde vamos .
