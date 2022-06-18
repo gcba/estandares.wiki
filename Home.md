@@ -23,4 +23,9 @@ Equipo de trabajo:
 - Santiago Bugdadi
 - Vanina Pappacena
 
-Lea sobre el proceso inicial, dónde estado y hacia dónde vamos .
+Conoce sobre el proceso inicial, dónde estado y hacia dónde vamos. 
+
+
+
+
+[web estandare](https://github.com/gcba/estandares)
