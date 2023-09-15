@@ -14,8 +14,3 @@ Historia
 Los estándares y el sistema de diseño Obelisco, esta construido por un equipo colaborativo en experiencia digital. Desde noviembre del 2018 trabajamos  en generar estándares de usabilidad y accesibilidad sobre los formularios. A partir de marzo del 2020, desde la nueva Subsecretaría de Experiencia Digital paso a ser un proyecto en los que durante 8 meses de trabajo en un equipo colaborativo con intermitencias de proyectos satélites se puedo llevar adelante el comienzo de la primera versión del proyecto. 
 
 Conocé sobre el proceso inicial, dónde estado y hacia dónde vamos. 
-
-
-
-
-[web estandare](https://github.com/gcba/estandares)
